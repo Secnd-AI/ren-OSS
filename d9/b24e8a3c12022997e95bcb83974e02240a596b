@@ -1,0 +1,30 @@
+backend/tests/test_red_team.py
+  s_adf30676864b7f::t_a89d2cae07fe27 1-52
+backend/modal_red_team.py
+  s_adf30676864b7f::t_a89d2cae07fe27 1-60,62
+  s_adf30676864b7f::t_d7e14f8427d59c 61,63
+docs/results/s3r-fixed-history/README.md
+  s_adf30676864b7f::t_a89d2cae07fe27 1-48
+docs/results/s3r-fixed-history/red-team.json
+  s_adf30676864b7f::t_a89d2cae07fe27 1-44855
+backend/red_team.py
+  s_adf30676864b7f::t_a89d2cae07fe27 1-302
+docs/results/s3r-fixed-history/protocol.md
+  s_adf30676864b7f::t_a89d2cae07fe27 1-72
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d9b24e8a3c12022997e95bcb83974e02240a596b",
+  "prompts": {},
+  "sessions": {
+    "s_adf30676864b7f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8f68aef1-ed4c-49ae-b3f0-c5e763516479",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
