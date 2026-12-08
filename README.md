@@ -1,4 +1,8 @@
-# Secnd
+# ren-oss v1.1.0 (archived)
+
+> **Archived.** This repository is **ren-oss v1.1.0**, our earlier open-source Ren model. It is no longer developed or served.
+> The current model is **ren-1.1.2**, served through the API at api.secndai.com. Its weights are not public.
+> Current results: https://secndai.com/research. Every number below is ren-oss v1.1.0, measured on the hardware named beside it.
 
 Secnd is an AI lab building models that decide or ask for help.
 
@@ -6,20 +10,20 @@ A decision model takes a situation and a list of options, then returns one optio
 probability. To trust software to act alone, you need proof of when it's safe. So we measure how
 many decisions a model can handle alone, with proof, per dollar.
 
-**Status:** Ren is public. The Secnd product isn't built, and it has no users or revenue. No real
-business has run Ren yet.
+**Status:** archived. This repository is a snapshot of ren-oss v1.1.0. The Secnd product described below was not built in this repository,
+and no real business has run ren-oss.
 
-## Ren
+## ren-oss v1.1.0
 
-Ren is our first model. It has 396M parameters and it's trained once. It can work from option names
+ren-oss is our first model. It has 396M parameters and it's trained once. It can work from option names
 alone and gets better with a few examples.
 
-- **Weights:** [`Secnd-AI/ren` at `v1.1.0`](https://huggingface.co/Secnd-AI/ren/tree/v1.1.0), under CC BY-SA 4.0
-- **Training:** 422,906 rows from 38 sets, 12 licensed public sets and 26 written ones, for about $129 of compute
+- **Weights:** [`Secnd-AI/ren` at `v1.1.0`](https://huggingface.co/Secnd-AI/ren/tree/v1.1.0), under CC BY-SA 4.0. These are the archived ren-oss weights, not ren-1.1.2.
+- **Training:** 422,906 rows from 38 sets, 12 licensed public sets and 26 written ones, for about $129 of compute (ren-oss v1.1.0 only)
 
 ## Results
 
-| Test | Ren | Comparison |
+| Test (ren-oss v1.1.0) | ren-oss | Comparison |
 | --- | ---: | --- |
 | Typed-decisions, mixed test | 79.7% | OpenDecider-nano 79.6%; OpenDecider's run of Jev 1.13 75.4% |
 | BANKING77, no examples | 69.0% | Jev 79.7%, from a published study |
@@ -35,9 +39,9 @@ alone and gets better with a few examples.
 
 **Speed and cost:**
 
-- **GPU:** 26 ms, not counting the network.
-- **Through the endpoint:** 424 ms p50 from India to one A10G in the US.
-- **Cost:** $0.083 per 1,000 decisions at full load. Jev works out to about $0.008.
+- **GPU:** 26 ms on one A10G, ren-oss v1.1.0, not counting the network.
+- **Through the endpoint:** 424 ms p50 from India to one A10G in the US (ren-oss v1.1.0; ren-1.1.2 is a different model on different hardware).
+- **Cost:** $0.083 per 1,000 decisions at full load (ren-oss v1.1.0, one A10G). Jev works out to about $0.008.
 
 Sources: [training pools](docs/results/s2/wide-round.md), [gate](docs/results/s3r/README.md),
 [load test](docs/results/s8/load-gpu-secnd-ren-1.json).
@@ -50,9 +54,7 @@ isn't, it asks. With consent, real decisions from Secnd will train the next Ren.
 
 ## Next
 
-1. Build the GitHub connector.
-2. Test Ren against Jev on real decisions.
-3. Close the BANKING77 gap, so Ren can prove more of its answers are safe.
+Nothing here. Development moved to ren-1.1.2, a closed model served through the API. See https://secndai.com/research and https://docs.secndai.com.
 
 ## Develop
 
